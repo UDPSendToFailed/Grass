@@ -1,0 +1,32 @@
+# Build outputs
+build/
+out/
+*.exe
+*.obj
+*.pdb
+*.ilk
+*.lib
+*.exp
+
+# Read-only reference repositories
+refs/
+
+# CUDA reference PDFs (local)
+CUDA_C_*.pdf
+
+# IDE / OS
+.vs/
+.vscode/
+*.user
+*.suo
+CMakeUserPresets.json
+
+# Screen recordings
+*.mp4
+
+# Python, ImGui, CTest, and scratch outputs
+__pycache__/
+*.pyc
+imgui.ini
+Testing/
+scratch_capture.png
